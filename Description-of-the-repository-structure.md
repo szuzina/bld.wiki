@@ -1,3 +1,5 @@
+By forking the repository, everybody can make adjustments, in addition to the fine-tuning possibilities in the notebook. 
+
 ```mermaid
 graph TD
   bld --> bld_inner

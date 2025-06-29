@@ -5,3 +5,9 @@ The `MetricsEvaluator` class calculates all the metrics for one patient's image 
 The `BLDCalculator` class implements the calculation steps for BLD. The `DistanceCalculator` class finds the pairwise distances between reference and test contour points. The `MSICalculator` class computes the MSI values for all slices corresponding to a patient. The `EvaluationMetrics` class stores the metrics data.
 
 The `utils` folder carries further functions for visualization and implementation of the mask splitting algorithm.
+
+
+Possibilities for adjusting the code to different applications:
+1) contour pairing: We used the closest center of mass method, but more sophisticated ideas could be useful for different datasets. The function `pair_contours` of the `MSICalculator` class is reponsible for the pairing method.
+2) dealing with different number of contours: There is a possibility to assign MSI value of zero to those slices which have different numbers of reference and test masks. Alternatively, these slices can be excluded from the analysis. Both solutions are implemented, the first one can be achieved by using the `msindex`, `idx`, `haus`, `dice`, `jacc` attributes of the `MetricsEvaluator` class. For having zeros included, use the `msiwithzeros`, `idxallslices`, `hausdorffallslices`, `diceallslices`, `jaccardallslices` attributes of the same class. 
+3) split masks: We defined minimum are of 50 pixels to consider a mask for splitting. The ratio of the current convexity defect length and the maximal convexity defect length is considered for filtering the convexity defect points. The `max_dist_ratio` constant of the same class defines a maximal ratio, only the ratios above this value will be considered for splitting. These constants can be modified in the `MaskSplitter` class initialization.

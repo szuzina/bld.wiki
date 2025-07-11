@@ -1,3 +1,4 @@
 By forking the repository, everybody can make adjustments, in addition to the fine-tuning possibilities in the notebook. 
 
-file:///home/fazekas/Let%C3%B6lt%C3%A9sek/bld.drawio.png
+
+![Repository_structure](https://drive.google.com/file/d/1fhqAvlG7ME_53H3LSTjcAz488uIhukYj/view?usp=sharing)

@@ -10,7 +10,7 @@ Using Linux terminal for training:
 * every time opening the terminal, the declaration of the environmental variables is needed.
 `export nnUNet_raw="..."`
 `export nnUNet_preprocessed="..."`
-`export nnUNet_results="..."
+`export nnUNet_results="..."`
 * the package requirements, as well as `nnunetv2` needs to be installed to the `venv` (it can be created manually using terminal).
 
 
